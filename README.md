@@ -1,0 +1,2 @@
+se realizan para que los sistemas, redes, dispositivos y datos de una organización funcionen de manera segura y confiable.
+La idea no es solamente reaccionar cuando ocurre un ataque. También se trata de prevenir, detectar, responder y recuperarse ante posibles amenazas. Una operación de ciberseguridad puede incluir monitorear las redes, controlar quién tiene acceso, mantener los sistemas actualizados, detectar actividades sospechosas y tener procedimientos para responder ante un incidente.
